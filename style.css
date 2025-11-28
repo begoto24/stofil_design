@@ -90,6 +90,13 @@ header .logo h2 {
   text-shadow: 0 3px 10px rgba(0,0,0,0.45);
 }
 
+header .logo span {
+  font-size: 1.7rem;
+  color: #222;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
 header .logo img {
   width: 36px;
   height: auto;
